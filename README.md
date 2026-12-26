@@ -4,6 +4,8 @@
 
 Docker Engine과 관리자 계정을 먼저 준비하세요. 이 role은 소켓 파일을 직접 생성하거나 권한을 바꾸지 않습니다.
 
+[전체 Ansible Role 목록과 사용 가이드](https://github.com/codesuiteapp/ansible-roles/blob/main/docs/roles.md)
+
 ## 사용 가이드
 
 1. [설치와 첫 실행](docs/getting-started.md)
